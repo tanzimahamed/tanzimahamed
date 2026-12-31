@@ -1,68 +1,43 @@
-# Hi, I'm Tanzim Ahamed 
+<h1 align="center">Tanzim Ahamed</h1>
 
-**Aspiring AI/ML Engineer | ICE Student at Daffodil International University**
-
-I'm an Information and Communication Engineering student with a growing focus on machine learning and deep learning. I enjoy building practical projects that connect software, data and hardware, and I'm continuously sharpening my problem-solving skills along the way.
-
----
-
-##  What I'm Working On
-
--  Learning **Machine Learning, Deep Learning and PyTorch**
--  Building the ML-based victim detection model for a search-and-rescue drone
--  Strengthening my fundamentals in Python, NumPy, Pandas and Scikit-learn
+<p align="center">
+  <strong>Machine Learning &amp; Deep Learning Enthusiast</strong><br>
+  Information and Communication Engineering, Daffodil International University
+</p>
 
 ---
 
-##  Tech Stack
+I build practical projects that combine **software, data and hardware**. Currently developing an ML-based victim detection model for a search-and-rescue drone and learning deep learning with PyTorch.
 
-**Languages & Libraries**
+**Career goal:** to become an **AI Engineer** who builds intelligent systems for real-world problems.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
+## Featured Projects
 
-**Hardware & Tools**
+- [**Search-and-Rescue Drone**](https://github.com/tanzimahamed/SARD-Drone-Rescue-ML): ML-based victim detection *(in progress)*
+- [**JusticeHammer-BD**](https://github.com/tanzimahamed/JusticeHammer-BD): case-reporting system in PHP and MySQL
+- [**Food Spoilage Detection**](https://github.com/tanzimahamed/Food-Spoilage-Detection-using-Arduino-AI): IoT monitoring with sensors and AI
+- [**Water Quality Monitoring**](https://github.com/tanzimahamed/Water-Quality-Monitoring-System-Using-Arduino): Arduino-based sensor system
 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+## Skills
 
----
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</p>
 
-##  Featured Projects
+## Let's Connect
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| [**SARD-Drone-Rescue-ML**](https://github.com/tanzimahamed/SARD-Drone-Rescue-ML) | Compact search-and-rescue drone with a custom flight controller, motor driver and ML-based victim detection *(in progress)* | Python, ML, Embedded Systems |
-| [**JusticeHammer-BD**](https://github.com/tanzimahamed/JusticeHammer-BD) | Case-reporting system built as a DBMS term project | PHP, MySQL |
-| [**Food Spoilage Detection System**](https://github.com/tanzimahamed/Food-Spoilage-Detection-using-Arduino-AI) | IoT system that monitors food condition with sensors and AI | ESP32, PHP, MySQL, Python |
-| [**Water Quality Monitoring System**](https://github.com/tanzimahamed/Water-Quality-Monitoring-System-Using-Arduino) | Arduino-based system for monitoring water quality | Arduino, Sensors |
-
----
-
-##  Currently Learning
-
-- Deep Learning with PyTorch
-- Computer Vision and object detection
-- Model training, evaluation and deployment
-
----
-
-##  Connect With Me
-
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tanzim.ahamed.bd@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanzim-ahamed-/)
-
----
-
-⭐ *Always learning, building and improving.*
-
-
-
-
-
-
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanzim-ahamed-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tanzim.ahamed.bd@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/tanzimahamed"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
